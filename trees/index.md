@@ -26,17 +26,11 @@ My research focuses on programming language theory, type systems, and formal met
 
 </block>
 
-<block slug="bio" title="Bio & Teaching">
-
-**Education**
+<block slug="education" title="Education">
 
 - Oct. 2026 – present: Ph.D. student, Department of Mathematical and Computing Science, Institute of Science Tokyo
 - Oct. 2024 – Sep. 2026: M.S., Department of Mathematical and Computing Science, Institute of Science Tokyo *(entered Tokyo Institute of Technology)*
 - B.S. in Computer Science, Jinan University
-
-**Teaching**
-
-- Fall 2026: Teaching Assistant, Computer Science course (Prof. Hidehiko Masuhara), Institute of Science Tokyo
 
 </block>
 
